@@ -1,3 +1,5 @@
+
+
 # huobi-java-api
 huobi Restful api java client. 
 
@@ -10,7 +12,7 @@ huobi Restful api java client.
 
 ```java
 HuobiConfig.API_HOST="api.huobi.pro"
-HuobiConfig.REST_API_UR="https://api.huobi.pro"
+HuobiConfig.REST_API_URL="https://api.huobi.pro"
 HuobiConfig.WS_API_URL="wss://api.huobi.pro:443/ws"
 
 ```
@@ -36,5 +38,4 @@ HuobiConfig.WS_API_URL="wss://api.huobi.pro:443/ws"
 
 ## 需要鉴权的WebSocket 
 
-这类 web socket目前不支持 `okhttp`所以引入了 `Java-WebSocket` ,逻辑在`HuobiApiAuthWebSocketClient` 中。 等huobi兼容后移除该依赖。 
-
+这类 web socket目前不支持 `okhttp`所以引入了 `Java-WebSocket` ,逻辑在`HuobiApiAuthWebSocketClient` 中。 等huobi兼容后移除该依赖。
